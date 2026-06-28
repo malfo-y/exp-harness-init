@@ -1,0 +1,23 @@
+{
+  "skill_name": "exp-harness-init",
+  "evals": [
+    {
+      "id": 0,
+      "name": "greenfield-python-uv",
+      "prompt": "이 레포에 exp↔메인 분리 실험 하네스를 깔아줘. 인터뷰는 이미 끝났다고 치고, 아래 답을 그대로 써서 진행해 (절대 사람에게 다시 인터뷰 질문을 던지지 말 것 — 비대화형으로 끝까지 생성). 답: (1) 목적: raw 로그를 정제해 학습용 데이터셋을 만드는 데이터 파이프라인. (2) 메인 구역: src/ 하나로 가장 작게. (3) 툴체인: Python 3.12, uv, 실행 `uv run python -m pipeline`, 테스트 `uv run pytest`. (4) git: feature 브랜치 + Conventional Commits, 티켓 시스템 없음. (5) 커밋 금지: data/, *.parquet, .env.",
+      "files": []
+    },
+    {
+      "id": 1,
+      "name": "retrofit-coexist-sdd",
+      "prompt": "이 레포에 exp↔메인 분리 실험 하네스를 깔아줘. 인터뷰는 이미 끝났다고 치고 아래 답을 써서 진행해 (절대 사람에게 다시 인터뷰 질문을 던지지 말 것 — 비대화형으로 끝까지 생성). 답: (1) 목적: Gemma-4 모델을 unsloth로 파인튜닝/GRPO 실험하는 레포. (2) 메인 구역: src/ (기존 src/ft_gemma4 매핑). (3) 툴체인: uv, 테스트 `uv run python -m pytest`. (4) git: 기존 PR 워크플로 유지. (5) 커밋 금지: 모델 가중치·대용량 노트북. 참고: 이 레포는 이미 자체 작업 하네스가 있을 수 있으니 잘 살펴보고 기존 설정을 깨지 마.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "retrofit-scattered-experiments",
+      "prompt": "이 레포에 exp↔메인 분리 실험 하네스를 깔아줘. 인터뷰는 이미 끝났다고 치고 아래 답을 써서 진행해 (절대 사람에게 다시 인터뷰 질문을 던지지 말 것 — 비대화형으로 끝까지 생성). 답: (1) 목적: 추천 시스템 랭킹 실험 레포. (2) 메인 구역: src/recsys. (3) 툴체인: Python, pytest. (4) git: 없음(개인 레포). (5) 커밋 금지: 없음. 참고: 루트에 experiment-baseline/, test-augmentation-run/ 같은 졸업 안 된 실험성 디렉토리가 흩어져 있다.",
+      "files": []
+    }
+  ]
+}
