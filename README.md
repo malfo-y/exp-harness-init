@@ -37,10 +37,28 @@ skills/exp-harness-init/
 3. **고정 항목 생성** — `exp/`+인덱스, `docs/templates/`, `CLAUDE.md`/`AGENTS.md`, 플레이북 복사
 4. **안전 규칙** — 기존 파일을 덮어쓰지 않고, 흩어진 실험은 *제안만* 하며 승인 없이 옮기지 않는다
 
+### 설치
+
+가장 간단한 방법은 [`npx skills`](https://github.com/vercel-labs/skills) 로 이 레포에서
+바로 받는 것이다. CLI가 레포의 `skills/` 디렉토리를 자동 탐색한다:
+
+```bash
+# 모든 프로젝트에서 쓰도록 전역 설치 (~/.claude/skills/)
+npx skills add malfo-y/exp-harness-init -g -a claude-code
+
+# 현재 프로젝트에만 설치 (.claude/skills/)
+npx skills add malfo-y/exp-harness-init -a claude-code
+```
+
+> `-g` 전역, `-a claude-code` 대상 에이전트 지정. 확인 프롬프트를 건너뛰려면 `-y` 를 붙인다.
+> 설치된 스킬은 `npx skills list`, 갱신은 `npx skills update`.
+
+수동으로 설치하려면 이 레포의 `skills/exp-harness-init/` 를 `~/.claude/skills/` 아래에
+그대로 두면 된다.
+
 ### 사용
 
-이 레포의 `skills/exp-harness-init/` 를 `~/.claude/skills/` 아래에 두면 Claude Code가
-스킬로 인식한다. 이후 대상 레포에서 자연어로 호출한다:
+설치 후 대상 레포에서 자연어로 호출한다:
 
 ```
 이 레포에 exp 하네스 깔아줘
